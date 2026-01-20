@@ -1,0 +1,254 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+/* ===== Header ===== */
+.main-header {
+    background-image: url('img/0cf2946f8ff668e7fa45db80c3d3f980.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+.header-title {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+.header-title h1 {
+    color: #fff;
+    font-size: 2rem;
+}
+
+.header-nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    position: relative;
+}
+
+.header-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header-link:hover {
+    color: #ffd700;
+}
+
+.nav-toggle {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.header-content h2 {
+    font-size: 2rem;
+}
+
+.header-content p {
+    font-size: 1rem;
+}
+
+.header-btn {
+    padding: 10px 25px;
+    background: #ffd700;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.header-btn:hover {
+    background: #ffc107;
+    transform: scale(1.05);
+}
+
+/* ===== Contact Info ===== */
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-item i {
+    font-size: 2rem;
+    color: #ffd700;
+}
+
+/* ===== Contact Form ===== */
+.contact-section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.contact-container {
+    max-width: 600px;
+    width: 100%;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ===== Footer ===== */
+.main-footer {
+    width: 100%;
+    background-color: #111;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-link {
+    margin: 0 12px;
+    color: #ccc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #ff7a00;
+}
+
+.footer-social {
+    margin-bottom: 20px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    margin: 0 8px;
+    border-radius: 50%;
+    background-color: #222;
+    color: #fff;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
+
+.social-icon.facebook:hover { background-color: #1877F2; }
+.social-icon.whatsapp:hover { background-color: #25D366; }
+.social-icon.instagram:hover { background-color: #E1306C; }
+.social-icon.phone:hover { background-color: #ffd700; }
+.social-icon.email:hover { background-color: #ff7a00; }
+.social-icon.globe:hover { background-color: #00bfff; }
+
+.footer-text {
+    font-size: 14px;
+    color: #aaa;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .header-title h1 { font-size: 1.5rem; }
+    .header-content h2 { font-size: 1.5rem; }
+    .header-content p { font-size: 0.9rem; }
+    .contact-form h2 { font-size: 1.5rem; }
+    .contact-info i { font-size: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+    .header-nav {
+        flex-direction: column;
+        display: none;
+    }
+
+    .header-nav.active {
+        display: flex;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .contact-form h2 { font-size: 1.2rem; }
+    .contact-info { flex-direction: column; gap: 20px; }
+}

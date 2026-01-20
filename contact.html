@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Your Drink</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="main-header">
+  <div class="header-title">
+    <h1>Your Drink</h1>
+  </div>
+
+  <nav class="header-nav" id="header-nav">
+    <a href="index.html" class="header-link">Home</a>
+    <a href="about.html" class="header-link">About</a>
+    <a href="menu.html" class="header-link">Menu</a>
+    <a href="contact.html" class="header-link">Contact</a>
+    <a href="login.html" class="header-link">Login</a>
+    <button class="nav-toggle" id="nav-toggle">&#9776;</button>
+  </nav>
+
+  <div class="header-content">
+    <h2>Get in Touch</h2>
+    <p>Have questions or feedback? Send us a message!</p>
+  </div>
+</header>
+
+<!-- Contact Info -->
+<section class="contact-info">
+  <div class="info-item">
+    <i class="fas fa-phone"></i>
+    <p>+967 770855826</p>
+  </div>
+  <div class="info-item">
+    <i class="fas fa-envelope"></i>
+    <p>info@yourdrink.com</p>
+  </div>
+  <div class="info-item">
+    <i class="fas fa-map-marker-alt"></i>
+    <p>Sana'a, Yemen</p>
+  </div>
+  <div class="info-item">
+    <i class="fas fa-globe"></i>
+    <p>www.yourdrink.com</p>
+  </div>
+</section>
+
+<!-- Contact Form -->
+<section class="contact-section">
+  <div class="contact-container">
+    <form action="#" method="post" class="contact-form">
+      <h2>Contact Us</h2>
+
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="header-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="main-footer">
+  <div class="footer-container">
+    <!-- روابط Footer -->
+    <div class="footer-links">
+      <a href="index.html" class="footer-link">Home</a>
+      <a href="about.html" class="footer-link">About</a>
+      <a href="menu.html" class="footer-link">Menu</a>
+      <a href="contact.html" class="footer-link">Contact</a>
+    </div>
+
+    <!-- أيقونات التواصل الاجتماعي -->
+    <div class="footer-social">
+      <a href="https://www.facebook.com/share/1G2diBRra2/" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/qr/BI3PP4XLBHDBH1" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+      <a href="tel:+96770855826" class="social-icon phone"><i class="fas fa-phone"></i></a>
+      <a href="mailto:info@yourdrink.com" class="social-icon email"><i class="fas fa-envelope"></i></a>
+      <a href="https://www.yourdrink.com" class="social-icon globe"><i class="fas fa-globe"></i></a>
+    </div>
+
+    <!-- نص الحقوق -->
+    <div class="footer-text">
+      <p>&copy; 2026 Your Drink. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const navToggle = document.getElementById('nav-toggle');
+const navMenu = document.getElementById('header-nav');
+
+navToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>

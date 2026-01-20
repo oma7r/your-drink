@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Drink</title>
+
+    <link rel="stylesheet" href="as.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- WOW Slider -->
+    <link rel="stylesheet" type="text/css" href="engine0/style.css">
+    <script src="engine0/jquery.js"></script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="main-header">
+
+    <div class="header-title">
+        <h1>Your Drink</h1>
+    </div>
+
+    <nav class="header-nav" id="header-nav">
+        <a href="index.html" class="header-link">Home</a>
+        <a href="about.html" class="header-link">About</a>
+        <a href="menu.html" class="header-link">Menu</a>
+        <a href="contact.html" class="header-link">Contact</a>
+        <a href="login.html" class="header-link">Login</a>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <div class="header-content">
+        <h2>Refresh Your Day</h2>
+        <p>Delicious drinks crafted just for you.</p>
+        <a href="menu.html" class="header-btn">Explore Menu</a>
+    </div>
+
+</header>
+
+<!-- ===== NEW SECTION (بديل Our Story) ===== -->
+<section class="features">
+
+    <h2 class="features-title">Why Choose Us?</h2>
+
+    <div class="features-box">
+
+        <div class="feature-item">
+            <i class="fas fa-leaf"></i>
+            <h3>Fresh Ingredients</h3>
+            <p>We use only natural and fresh fruits for all our drinks.</p>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-glass-whiskey"></i>
+            <h3>Quality Drinks</h3>
+            <p>Every drink is crafted with care and perfect taste.</p>
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-truck"></i>
+            <h3>Fast Service</h3>
+            <p>Quick preparation and friendly service every time.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===== SLIDER ===== -->
+<main id="az">
+    <div class="az1">
+        <div id="wowslider-container0">
+            <div class="ws_images">
+                <ul>
+                    <li><img src="data0/images/1.jpg"></li>
+                    <li><img src="data0/images/2.jpg"></li>
+                    <li><img src="data0/images/3.jpg"></li>
+                    <li><img src="data0/images/4.jpg"></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="engine0/wowslider.js"></script>
+<script src="engine0/script.js"></script>
+
+<!-- ===== FOOTER ===== -->
+<footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-links">
+            <a href="index1.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+
+       <div class="footer-social">
+    <a href="https://facebook.com/YourPage" target="_blank" class="social-icon facebook">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://wa.me/1234567890" target="_blank" class="social-icon whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://instagram.com/YourPage" target="_blank" class="social-icon instagram">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+
+
+        <div class="footer-text">
+            <p>&copy; 2026 Your Drink. All Rights Reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const nav = document.getElementById("header-nav");
+
+hamburger.onclick = () => {
+    nav.classList.toggle("show");
+};
+</script>
+
+</body>
+</html>

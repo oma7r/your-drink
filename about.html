@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Drink | About</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="as.css"> <!-- الهيدر والفوتر الأساسي -->
+    <link rel="stylesheet" href="about.css"> <!-- CSS خاص بالصفحة -->
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="main-header">
+
+    <div class="header-title">
+        <h1>Your Drink</h1>
+    </div>
+
+    <nav class="header-nav" id="header-nav">
+        <a href="index.html" class="header-link">Home</a>
+        <a href="about.html" class="header-link">About</a>
+        <a href="menu.html" class="header-link">Menu</a>
+        <a href="contact.html" class="header-link">Contact</a>
+        <a href="login.html" class="header-link">Login</a>
+    </nav>
+
+    <div class="hamburger" id="hamburger">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <div class="header-content">
+        <h2>About Us</h2>
+        <p>Discover our story and passion for crafting fresh drinks.</p>
+    </div>
+
+</header>
+
+<script>
+    const hamburger = document.getElementById("hamburger");
+    const nav = document.getElementById("header-nav");
+
+    hamburger.onclick = () => {
+        nav.classList.toggle("show");
+    };
+</script>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="about-section">
+    <h2 class="about-title">Our Story</h2>
+
+    <div class="about-content">
+
+        <div class="about-item">
+            <img src="img/222.jpeg" alt="Fresh Ingredients">
+            <h3>Fresh Ingredients</h3>
+            <p>We select only the freshest ingredients to make your drinks delightful and healthy.</p>
+        </div>
+
+        <div class="about-item">
+            <img src="img/444.jpeg" alt="Handcrafted">
+            <h3>Handcrafted Drinks</h3>
+            <p>Every drink is handcrafted with care and attention to deliver perfect flavor.</p>
+        </div>
+
+        <div class="about-item">
+            <img src="img/555.jpeg" alt="Community Focused">
+            <h3>Community Focused</h3>
+            <p>We support our community and aim to bring joy one drink at a time.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <p><i class="fas fa-phone-alt"></i>770855826</p>
+            <p><i class="fas fa-envelope"></i> hamzaalhussam@yourdrink.com</p>
+            <p><i class="fas fa-map-marker-alt"></i> sixty street, shamlan</p>
+        </div>
+
+        <div class="footer-social">
+            <a href="https://www.facebook.com/share/1G2diBRra2/" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/qr/BI3PP4XLBHDBH1" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <div class="footer-text">
+            <p>&copy; 2026 Your Drink. All Rights Reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
